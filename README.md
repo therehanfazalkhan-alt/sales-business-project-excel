@@ -2,6 +2,7 @@
 This interactive Excel dashboard provides a comprehensive analysis of sales performance across different regions, customer segments, and time periods. It is designed to help stakeholders track key metrics like total revenue, quantity sold, and individual sales performance at a glance.
 
 *** Key Data Insights**
+
 Based on the current data visualization, the following insights were derived:
 - Total Revenue: The business generated a total sales value of $43,206.90 with an average price of $2.24 per unit.
 - Customer Segmentation: The majority of the business is driven by Retail customers (62%), while Wholesale accounts for 38%.
@@ -11,6 +12,7 @@ Based on the current data visualization, the following insights were derived:
 - Customer Loyalty: Cust 3082 is identified as the top-tier customer with a total spend of $585.88.
 
 *** Technical Features**
+
 Dynamic Data Filtering: Integrated Slicers for Regions (Central, East, North, South, West) and Product Categories (Chair, Laptop, Monitor, etc.) for real-time updates.
 - Time-Series Analysis: A dedicated Timeline Slicer for monthly and yearly (2023-2025) analysis.
 - Advanced Visualization: * Donut Charts for Payment Methods and Customer types.
